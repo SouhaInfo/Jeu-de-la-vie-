@@ -1,4 +1,4 @@
-#include "grille.hh"
+#include "grille.h"
 #include <iostream>
 #include <stdexcept>
 using namespace std; 
