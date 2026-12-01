@@ -40,32 +40,3 @@ Les cases hors de la grille sont considérées comme mortes.
 Structures disponibles : `oscillateurligne`, `floraison`, `planeur`, `oscillateurcroix`.
 
 Les données sont stockées dans un `std::vector<std::vector<etatcellule>>`. La classe n'a ni constructeur par recopie ni destructeur écrits à la main (règle des 0).
-
-## Compilation
-
-Le projet utilise CMake. Catch2 est téléchargé automatiquement à la configuration (connexion internet nécessaire la première fois).
-
-```bash
-cmake -S . -B build
-cmake --build build
-```
-
-Ou ouvrir `CMakeLists.txt` dans Qt Creator.
-
-## Exécution
-
-Tests unitaires :
-
-```bash
-./build/jeu_de_la_vie_test
-```
-
-Mode texte : une structure est placée au milieu de la grille. Chaque appui sur Entrée affiche la génération suivante.
-
-```bash
-./build/jeu_de_la_vie_texte
-```
-
-## À venir
-
-Interface graphique avec la bibliothèque SFML : affichage en continu, ajout de structures et de cellules à la souris, mise en pause.
