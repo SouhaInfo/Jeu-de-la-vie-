@@ -2,6 +2,9 @@
 
 Implémentation du jeu de la vie de Conway en C++, réalisée dans le cadre du TP 2 de POO2 (L3 Informatique).
 
+<img width="800" height="500" alt="demo" src="https://github.com/user-attachments/assets/fbdde494-5ebe-41ad-bc8a-70921518a138" />
+
+
 ## Principe
 
 La grille contient des cellules vivantes ou mortes. À chaque génération :
