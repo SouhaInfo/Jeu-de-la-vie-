@@ -1,4 +1,4 @@
-#include "affichage_sfml.hh"
+#include "affichage_sfml.h"
 
 affichage_jeu_de_la_vie::affichage_jeu_de_la_vie(unsigned int largeur, unsigned int hauteur, unsigned int zoom)
     : largeur_(largeur), hauteur_(hauteur), taille_cellule_(10 * (zoom == 0 ? 1 : zoom)), mode_(mode::inverser),
