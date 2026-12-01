@@ -20,10 +20,10 @@ Les cases hors de la grille sont considérées comme mortes.
 
 | Fichier | Rôle |
 |---|---|
-| `grille.hh` | déclaration de la classe `grille` et des types `etatcellule`, `structure`, `coordonnee` |
-| `grille.cc` | implémentation des méthodes |
-| `main.cc` | tests unitaires Catch2 (fournis) |
-| `main_texte.cc` | programme principal en mode texte (question 6) |
+| `grille.h` | déclaration de la classe `grille` et des types `etatcellule`, `structure`, `coordonnee` |
+| `grille.cpp` | implémentation des méthodes |
+| `main.cpp` | programme principal avec l'interface graphique SFML |
+| `affichage_sfml.h` / `affichage_sfml.cpp` | affichage de la grille et gestion de la souris et du clavier |
 | `CMakeLists.txt` | configuration de la compilation |
 
 ## Classe `grille`
